@@ -1,0 +1,100 @@
+<resources>
+    <string name="app_name">Duma_WellnessApp</string>
+    <string name="Healthy_text">
+        Healthy Recipes \n\n
+        1. Fruit Salad \n
+        A mix of fresh fruits like Bananas, apples and oranges.\n\n
+        2. Grilled Chicken \n
+        Low fat grilled chicken served with vegetables. \n\n
+        3. Vegetable stir Fry \n
+        Carrots, broccoli and peppers cooked lightly \n\n
+        4. Oatmeal Breakfast. \n
+        Oats with milk and fruits. \n\n
+        5.Avocado Toast \n
+        Whole graine dbread topped with Avocado. \n\n
+        6. Boiled Eggs. \n
+        Rich in protein and easy to prepare \n\n
+        7. Smothie Bowl \n
+        Blended fruits with yoghurt and nuts. \n\n
+        8. Brown rice and beans \n
+        Healthy and full of fiber. \n\n
+        9. Baked fish. \n
+        Fish baked with Lemon and spices. \n\n
+        10. Greek yoghurt and Honey. \n
+        Good for digestion and very nutritious. \n\n
+    </string>
+    <string name="nutrition_advice">
+        Nutrition Advice \n\n
+        1.Vitamin A. \n
+        Supports your immune system, metabolism and vision. \n\n
+        2.Vitamins B1 – 12. \n
+        All help your body turn food into energy. \n\n
+        3.Vitamin C. \n
+        Supports your body bones and teeth. \n\n
+        4.Vitamin D. \n
+        Partners with calcium to build and maintain healthy bones.\n\n
+        5.Vitamin E. \n
+        Helps to protect your cells. \n\n
+        6.Vitamin K. \n
+        Helps your blood to clot and prevents excessive bleeding. \n\n
+    </string>
+    <string name="meditation">
+        Health Meditation \n\n
+        1. Improve Sleep Quality. \n
+        To combat insomnia, practice progressive muscle relaxation before bed. \n\n
+        2. Use Moving Meditations \n
+        Try "meditation in motion" like Tai Chi or Qigongt to improve balance and flexibility.\n\n
+        3. Target Physical Markers
+        Use deep, rhythmic breathing to engage your parasympathetic nervous system.
+    </string>
+    <string name="hydration_alerts">
+        1. Chemical Leaching. \n
+        Storing water in low-quality plastic bottles can lead to the leaching of BPA.\n\n
+        2.Heavy Metals. \n
+         Aging infrastructure can leak lead into tap water causing systemic health risks. \n\n
+        3.Microbiological Contamination. \n
+        Untreated water  poorly maintained dispensers can contain bacteria viruses, or parasites.
+    </string>
+    <string name="start_exercise">
+        1.Brisk Walking.\n
+         A simple, low-impact way to improve heart health.\n\n
+        2.Swimming.\n
+        Excellent for full-body conditioning making it ideal for those with joint pain.\n\n
+        3.Cycling.\n
+         Strengthens major muscle groups and improves cardiovascular endurance.\n\n
+        4.Yoga and Pilates.\n
+        These mind-body practices enhance both core stability and mental clarity.\n\n
+        5.Focus on the Breath.\n
+        Use the sensation of breathing (inhaling and exhaling through your nose) as an anchor for your attention.\n\n
+    </string>
+    <string name="daily_motivation">
+        1.World Health Day Affirmations.\n
+        Repeating positive statements can reduce stress hormones like cortisol by up to 23%.\n\n
+        2.For Physical Strength.\n
+        My body is strong, capable, and vibrant. Every cell vibrates with health.\n\n
+        3.For Mental Peace.\n
+        I choose peace over worry. I am the author of my own calm.\n\n
+        4.Celebrate Small Wins\n
+        Give yourself a small, immediate reward after finishing a task, like a few minutes of a fun game.
+    </string>
+    <string name="weekly_goals">
+        1.Sleep Consistency.\n
+        Go to bed and wake up within the same 30-minute window, even on weekends, to regulate your circadian rhythm.\n\n
+        2.Sugar Swap.
+        Replace one sugary beverage (soda or flavored coffee) with plain or sparkling water daily for the next 14 days.\n\n
+        3.Active Minutes.\n
+        Aim for 150 minutes of moderate-intensity cardio per week.
+    </string>
+    <string name="check_progress">
+        1.Urine Color.\n
+        Aim for "pale straw" or "light lemonade" color; completely clear may actually mean you are overhydrating.\n\n
+        2.Improved Concentration.\n
+        Can you focus on a single task for a few minutes longer than before?\n\n
+        3.Recovery.\n
+        Is your heart rate returning to normal more quickly after a brisk walk or workout?\n\n
+        4.Streak Consistency.\n
+         Check your tracking app (like Waterllama)—how many days in a row have you hit your baseline?\n\n
+        5.Efficiency\n
+         Do daily tasks like carrying groceries or climbing stairs feel slightly easier?
+    </string>
+</resources>
